@@ -1,1 +1,1 @@
-To access the wiki please visit my gitbook page here.
+To access the wiki please visit my gitbook page here -> https://hegdeatri.gitbook.io/banking-application/.
